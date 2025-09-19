@@ -1,0 +1,3 @@
+1. install new-express-app
+2. pada gitignore tambahkan .env
+3. copy env dan buat .env.example
